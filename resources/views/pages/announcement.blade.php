@@ -1,7 +1,7 @@
 <x-layouts.app title="Home: Solutions, Training & Contact Overview">
 
     <!-- <x-banner /> -->
-    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden lg:px-16">
         <div class="layout-container flex h-full grow flex-col">
             <main class="flex-1 max-w-[1300px] mx-auto w-full px-6 py-12">
                 <div class="mb-10 text-center md:text-left">
@@ -182,22 +182,22 @@
                     </button>
                 </div>
             </main>
-            <section class="bg-primary/5 dark:bg-primary/10 py-16 px-6 border-t border-primary/10">
-                <div class="max-w-[800px] mx-auto text-center">
-                    <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-900 dark:text-white">Stay Updated with
-                        TechSol</h2>
-                    <p class="text-slate-600 dark:text-slate-400 mb-8">Get the latest news, training updates, and tech
-                        insights delivered directly to your inbox.</p>
-                    <form class="flex flex-col sm:flex-row gap-3">
-                        <input
-                            class="flex-1 rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-primary focus:border-primary px-4 py-3 shadow-sm"
-                            placeholder="Enter your email address" type="email" />
-                        <button
-                            class="bg-primary text-white font-bold px-8 py-3 rounded-lg hover:opacity-90 transition-opacity shadow-lg shadow-primary/20 whitespace-nowrap">Subscribe
-                            Now</button>
-                    </form>
-                </div>
-            </section>
         </div>
     </div>
+    <section class="bg-primary/5 dark:bg-primary/10 py-16 px-6 border-t border-primary/10">
+        <div class="max-w-[800px] lg:max-w-full mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-900 dark:text-white">Stay Updated with
+                ProTech</h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-8">Get the latest news, training updates, and tech
+                insights delivered directly to your inbox.</p>
+            <form class="flex flex-col sm:flex-row gap-3 lg:max-w-lg mx-auto">
+                <input
+                    class="flex-1 rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-primary focus:border-primary px-4 py-3 shadow-sm"
+                    placeholder="Enter your email address" type="email" />
+                <button
+                    class="bg-primary text-white font-bold px-8 py-3 rounded-lg hover:opacity-90 transition-opacity shadow-lg shadow-primary/20 whitespace-nowrap">Subscribe
+                    Now</button>
+            </form>
+        </div>
+    </section>
 </x-layouts.app>

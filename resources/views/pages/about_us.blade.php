@@ -2,9 +2,9 @@
 
     <!-- <x-banner /> -->
     <!-- Paste your full homepage HTML here -->
-    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display lg:px-16">
         <div class="flex-1">
-            <section class="relative w-full py-16 px-6">
+            <section class="relative w-full py-16 lg:py-10 px-6 overflow-hidden">
                 <div class="mx-auto max-w-7xl">
                     <div class="relative h-[320px] w-full overflow-hidden rounded-xl bg-slate-500 shadow-2xl">
                         <div class="absolute inset-0 bg-cover bg-center opacity-60 mix-blend-overlay"
@@ -17,7 +17,7 @@
                             <span
                                 class="inline-block px-3 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-4 border border-primary/30">Our
                                 People</span>
-                            <h1 class="text-4xl md:text-5xl font-bold text-white leading-tight">Meet Our Team of <span
+                            <h1 class="text-3xl md:text-4xl font-bold text-white leading-tight">Meet Our Team of <span
                                     class="text-primary">IT Specialists</span></h1>
                         </div>
                     </div>

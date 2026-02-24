@@ -5,11 +5,11 @@
         <div class="layout-container flex h-full grow flex-col">
             <main class="flex-1">
                 <!-- Hero Section -->
-                <section class="max-w-[1280px] mx-auto px-10 py-16">
+                <section class="max-w-[1280px] mx-auto px-10 lg:px-14 py-16">
                     <div class="max-w-3xl">
                         <h1
-                            class="text-slate-900 dark:text-slate-100 text-5xl font-black leading-tight tracking-tight mb-6">
-                            Solutions Portfolio: <br /><span class="text-primary">Our Clients &amp; Projects</span>
+                            class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight mb-6">
+                            Solutions Portfolio <br /><span class="text-primary">Our Clients &amp; Projects</span>
                         </h1>
                         <p class="text-slate-600 dark:text-slate-400 text-xl font-normal max-w-2xl leading-relaxed">
                             Empowering industry leaders through mission-critical IT infrastructure, cloud modernization,
@@ -20,7 +20,7 @@
                 <!-- Filter Tabs -->
                 <div
                     class="sticky top-[73px] bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-40 border-b border-slate-200 dark:border-slate-800">
-                    <div class="max-w-[1280px] mx-auto px-10">
+                    <div class="max-w-[1280px] mx-auto px-10 lg:px-14">
                         <div class="flex gap-8 overflow-x-auto no-scrollbar">
                             <button
                                 class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-3 pt-4 whitespace-nowrap">
@@ -46,7 +46,7 @@
                     </div>
                 </div>
                 <!-- Grid Layout -->
-                <section class="max-w-[1280px] mx-auto px-10 py-12">
+                <section class="max-w-[1280px] mx-auto px-10 py-12 lg:px-14">
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         <!-- Project Card 1 -->
                         <div
@@ -331,7 +331,7 @@
                     </div>
                 </div>
                 <!-- Call to Action -->
-                <section class="max-w-[1280px] mx-auto px-10 py-24 text-center">
+                <section class="max-w-[1280px] mx-auto px-10 lg:px-14 py-24 text-center">
                     <div class="bg-primary/10 dark:bg-primary/5 rounded-3xl p-12 border border-primary/20">
                         <h2 class="text-3xl font-bold mb-4">Have a complex challenge?</h2>
                         <p class="text-slate-600 dark:text-slate-400 text-lg mb-8 max-w-xl mx-auto">

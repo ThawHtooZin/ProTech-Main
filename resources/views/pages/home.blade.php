@@ -4,14 +4,14 @@
     <!-- Paste your full homepage HTML here -->
     <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
         <div class="flex-1">
-            <section class="relative px-6 md:px-20 py-12 lg:py-24 overflow-hidden">
+            <section class="relative px-6 md:px-20 py-12 lg:py-10 overflow-hidden">
                 <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
                     <div class="flex-1 flex flex-col gap-8 text-left z-10">
                         <div class="flex flex-col gap-4">
                             <span class="text-primary font-bold tracking-widest text-sm uppercase">Advanced IT &amp;
                                 Engineering</span>
                             <h1
-                                class="text-slate-900 dark:text-slate-100 text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
+                                class="text-slate-900 dark:text-slate-100 text-4xl lg:text-6xl font-bold leading-[1.1] tracking-tight">
                                 Driving Digital <span class="text-primary">Innovation</span> for Enterprise Growth
                             </h1>
                             <p
