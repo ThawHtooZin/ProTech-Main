@@ -4,7 +4,7 @@
     <!-- Paste your full homepage HTML here -->
     <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
         <div class="flex-1">
-            <section class="relative px-6 md:px-20 py-15 lg:py-10 overflow-hidden">
+            <section class="relative px-6 md:px-20 py-15 lg:py-20 overflow-hidden">
                 <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
                     <div class="flex-1 flex flex-col gap-8 text-left z-10">
                         <div class="flex flex-col gap-4">

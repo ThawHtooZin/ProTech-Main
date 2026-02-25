@@ -1,11 +1,11 @@
 <header
-    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 px-10 lg:px-4 py-4
+    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 px-10 lg:px-6 py-4
            sticky top-0 z-50 w-full
-           bg-blue-50/80 dark:bg-blue-900/80 backdrop-blur-md">
+           bg-gray-100/80 dark:bg-gray-500/80 backdrop-blur-md">
 
     <!-- Logo & Title -->
     <div class="flex items-center gap-3 text-primary">
-        <div class="size-16 lg:size-14 rounded-2xl text-white flex items-center justify-center">
+        <div class="size-16 lg:size-15 rounded-2xl text-white flex items-center justify-center">
             <img src="{{ asset('images/logo.png') }}" alt="Company Logo" class="w-10 h-10 object-contain">
         </div>
         <h2 class="text-slate-900 dark:text-slate-100 text-xl lg:text-[22px] font-bold leading-tight tracking-tight">
