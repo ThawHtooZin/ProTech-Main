@@ -1,6 +1,5 @@
 <x-layouts.app title="Home: Solutions, Training & Contact Overview">
 
-    <x-banner />
     <!-- Paste your full homepage HTML here -->
     <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
         <div class="flex-1">

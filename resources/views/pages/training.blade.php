@@ -1,6 +1,6 @@
 <x-layouts.app title="Home: Solutions, Training & Contact Overview">
 
-    <!-- <x-banner /> -->
+    <x-banner />
     <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
         <div class="flex-1">
             <section class="max-w-[1280px] mx-auto px-10 lg:px-14 py-16">

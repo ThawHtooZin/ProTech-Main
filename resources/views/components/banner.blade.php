@@ -4,5 +4,5 @@
             <!-- your banner content -->
             <h1 class="text-white text-4xl">Banner</h1>
         </div>
-    </div> --}}
-</section>
+    </div>
+</section> --}}
