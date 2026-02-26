@@ -13,7 +13,7 @@
                         data-alt="Modern corporate office lobby with glass walls"
                         style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDozbfAufqU90OelPi1cMO__l9YUndYaLVWcycVBBW-bFr3FeVSJqwlqiE5oBAb5QD1TJndYuJiLYykLQR7PfwQJV8Gz7BFIZ0RZooIMbK4yhGR8jcMRTjc287XX_saREHRKBpTij_Qv6DxPrMKSOanKHTTcDWBBEPjO3jg8SM4QmmW_kXuB74szB-T8nWzTLVkSZaryEKbE76piySPJ-c5pSP7-nTZP6LDR6wkug_df4HO4wvElWz5u2I9hQ7QF959WBoQ-C2W56M');">
                     </div>
-                    <div class="relative z-20 max-w-2xl">
+                    <div class="relative z-20 max-w-2xl mt-28">
                         <h1 class="text-white text-4xl md:text-4xl font-bold leading-tight mb-4">Contact Us: Get in
                             Touch</h1>
                         <p class="text-slate-300 text-lg max-w-lg">We’re here to help you scale your business with

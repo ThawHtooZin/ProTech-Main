@@ -14,24 +14,24 @@
                     <div class="absolute top-[-10%] right-[-30%] w-[120%] h-[120%] border-[40px] border-primary/10 rounded-full"></div>
                     <div class="absolute top-[10%] right-[-5%] w-[80%] h-[80%] border-[20px] border-accent-blue/5 rounded-full"></div>
                 </div>
-                <div class="relative z-10 px-8 md:px-16 lg:px-24 max-w-3xl">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 text-white text-xs font-black uppercase tracking-[0.2em] mb-2 border border-primary/30 backdrop-blur-sm">
-                <span class="h-2 w-2 rounded-full bg-accent-blue animate-pulse"></span>
-                    Our Legacy
-                </span>
-                <h1 class="text-4xl md:text-5xl font-black text-white leading-[0.95] mb-2 tracking-tighter">
-                    Architecting <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent-blue">The Future.</span>
-                </h1>
-                <p class="text-xl md:text-lg text-slate-300 leading-relaxed font-light max-w-xl">
-                    Since 2010, we've transformed chaos into clarity. We don't just solve IT problems; we engineer competitive advantages through innovation and elite-level training.
-                </p>
-                <div class="mt-4 flex gap-4">
-                <button class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-xl font-bold shadow-xl shadow-primary/20 transition-all">Explore Our Impact</button>
-                </div>
-                </div>
-                </div>
-                </div>
-                </section>
+                    <div class="relative z-10 px-8 md:px-16 lg:px-24 max-w-3xl">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 text-white text-xs font-black uppercase tracking-[0.2em] mb-2 border border-primary/30 backdrop-blur-sm">
+                    <span class="h-2 w-2 rounded-full bg-accent-blue animate-pulse"></span>
+                        Our Legacy
+                    </span>
+                    <h1 class="text-4xl md:text-5xl font-black text-white leading-[0.95] mb-2 tracking-tighter">
+                        Architecting <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent-blue">The Future.</span>
+                    </h1>
+                    <p class="text-xl md:text-lg text-slate-300 leading-relaxed font-light max-w-xl">
+                        Since 2010, we've transformed chaos into clarity. We don't just solve IT problems; we engineer competitive advantages through innovation and elite-level training.
+                    </p>
+                    <div class="mt-4 flex gap-4">
+                    <button class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-xl font-bold shadow-xl shadow-primary/20 transition-all">Explore Our Impact</button>
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+            </section>
                 <section class="py-16 px-6 bg-white dark:bg-slate-900/50">
                     <div class="mx-auto max-w-7xl px-16">
                     <div class="text-center mb-10">

@@ -31,10 +31,14 @@
 <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
     <x-header />
 
-    <main>
-        {{ $slot }}
-    </main>
-
+        {{-- {{ $banner ?? '' }} --}}
+        <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
+            <div class="flex-1">
+                <main>
+                    {{ $slot }}
+                </main>
+            </div>
+        </div>
     <x-footer />
 </body>
 
