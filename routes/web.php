@@ -7,7 +7,7 @@ Route::get('/', function () {
 });
 
 Route::get('/about_us', function () {
-    return view('pages.about_us');
+    return view('pages.about_us2');
 });
 
 Route::get('/contact_us', function () {

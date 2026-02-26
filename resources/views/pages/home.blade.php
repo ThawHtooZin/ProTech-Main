@@ -84,7 +84,66 @@
                     </div>
                 </div>
             </section>
-            <section class="px-6 md:px-20 py-24 bg-white dark:bg-background-dark">
+            <section class="px-6 md:px-20 py-16">
+                <div class="max-w-7xl mx-auto">
+                    <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
+                        <div class="max-w-2xl">
+                            <h2 class="text-primary font-bold uppercase tracking-widest text-sm mb-4">Why Choose Us?
+                            </h2>
+                            <h3
+                                class="text-3xl md:text-5xl font-bold text-slate-900 dark:text-slate-100 leading-tight">
+                                Bridging the gap between complex technology and skilled talent.
+                            </h3>
+                        </div>
+                        <p class="text-slate-500 dark:text-slate-400 max-w-sm">
+                            We combine years of industry expertise with a passion for teaching the next generation
+                            of IT leaders and securing business infrastructure.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div
+                            class="p-8 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary/50 transition-all group">
+                            <div
+                                class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-3xl">lightbulb</span>
+                            </div>
+                            <h4 class="text-xl font-bold mb-3 text-slate-900 dark:text-slate-100">Expert
+                                Consultation</h4>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Strategic IT planning tailored specifically to your unique business architecture and
+                                long-term scaling goals.
+                            </p>
+                        </div>
+                        <div
+                            class="p-8 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary/50 transition-all group">
+                            <div
+                                class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-3xl">school</span>
+                            </div>
+                            <h4 class="text-xl font-bold mb-3 text-slate-900 dark:text-slate-100">Certified Trainers
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Learn from veteran architects who bring real-world enterprise scenarios into the
+                                classroom for hands-on mastery.
+                            </p>
+                        </div>
+                        <div
+                            class="p-8 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary/50 transition-all group">
+                            <div
+                                class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-3xl">support_agent</span>
+                            </div>
+                            <h4 class="text-xl font-bold mb-3 text-slate-900 dark:text-slate-100">Managed Services
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Reliable 24/7 maintenance, cloud monitoring, and rapid troubleshooting to keep your
+                                operations running smoothly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {{-- <section class="px-6 md:px-20 py-16 bg-white dark:bg-background-dark">
                 <div class="max-w-7xl mx-auto">
                     <div class="text-center mb-16">
                         <h2 class="text-primary font-bold uppercase tracking-widest text-sm mb-4">Core Competencies
@@ -181,8 +240,29 @@
                         </div>
                     </div>
                 </div>
-            </section>
-            <section class="px-6 md:px-20 py-24 bg-slate-100 dark:bg-slate-900">
+            </section> --}}
+            <!-- Stats/Partners Section -->
+            <div class="bg-slate-50 dark:bg-slate-900/50 py-10 border-y border-slate-200 dark:border-slate-800">
+                <div class="max-w-7xl mx-auto px-6 md:px-20 grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-slate-900 dark:text-slate-100">500+</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-wider">Enterprise Clients</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-slate-900 dark:text-slate-100">15k+</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-wider">Students Certified</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-slate-900 dark:text-slate-100">98%</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-wider">Success Rate</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-slate-900 dark:text-slate-100">24/7</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-wider">Global Support</div>
+                    </div>
+                </div>
+            </div>
+            <section class="px-6 md:px-20 py-16 bg-slate-100 dark:bg-slate-900">
                 <div class="max-w-7xl mx-auto">
                     <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
                         <div>
@@ -269,7 +349,7 @@
                     </div>
                 </div>
             </section>
-            <section class="px-6 md:px-20 py-24 bg-white dark:bg-background-dark scroll-mt-20" id="contact">
+            <section class="px-6 md:px-20 py-16 bg-white dark:bg-background-dark scroll-mt-20" id="contact">
                 <div class="max-w-7xl mx-auto">
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
                         <div class="flex flex-col gap-8">
